@@ -34,7 +34,7 @@ Das gesamte System ist datenorientiert (**Structure of Arrays**) aufgebaut, läu
 * `numpy`, `numba`, `psutil`, `pytest`
 
 ```powershell
-git clone https://github.com
+git clone https://github.com/Batwinx/ASTRA_GENESYS.git
 cd ASTRA_GENESYS
 python -m venv venv
 .\venv\Scripts\Activate.ps1
