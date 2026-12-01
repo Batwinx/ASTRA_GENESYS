@@ -6,6 +6,26 @@
 
 ---
 
+# ASTRA_GENESYS_Warum?
+Normale Entwickler hören einen Vortrag über Agentic Engineering und machen sich Notizen.
+Ich hörte einen Vortrag über Agentic Engineering und beschloss, eine L1-cache-residente Neurogenese-Engine mit biologischem Zellzyklus, Apoptose-Recycling, Self-Healing und automatischem Pruning zu bauen.
+Rückblickend betrachtet war das vermutlich nicht die effizienteste Nutzung eines Vormittags.
+Andererseits existiert jetzt ASTRA_GENESYS.
+Die Engine untersucht, wie sich Prinzipien der adulten Neurogenese auf adaptive Softwaresysteme übertragen lassen. Stammzellen werden aktiviert, neue Neuronen entstehen bei Bedarf, fehlerhafte Strukturen werden entfernt und Ressourcen konsequent recycelt.
+Kurz gesagt: Es ist das Ergebnis der Frage:
+"Was passiert, wenn man Neugier, Biologie, Performance-Optimierung und zu wenig Selbstkontrolle kombiniert?"
+
+
+# ASTRA_GENESYS_WHY?
+Most developers listen to a talk about Agentic Engineering and take notes.
+I listened to a talk about Agentic Engineering and decided to build an L1-cache-resident neurogenesis engine with a biological cell cycle, apoptosis recycling, self-healing capabilities, and automatic pruning.
+In hindsight, this was probably not the most efficient use of a morning.
+On the other hand, ASTRA_GENESYS now exists.
+The project explores how principles of adult neurogenesis can be translated into adaptive software systems. Stem cells activate when needed, new neurons emerge to restore lost functionality, faulty structures are removed, and computational resources are continuously recycled.
+In short, it is the result of asking:
+"What happens when curiosity, biology, performance optimization, and a complete lack of self-restraint collide?"
+
+
 ## Was es kann
 
 **ASTRA_GENESYS** ist eine eigenständige, extrem ressourcenschonende Meta-Regelungs- und Regenerations-Engine auf Basis der **adulten Neurogenese**. Sie verwaltet Populationen künstlicher Neuronen und Vorläuferzellen über einen vollständigen biologischen Zellzyklus (**G0 → G1 → S → G2 → M → IPC → Neuroblast → Reifes Neuron**) inklusive Kontrollpunkten (Checkpoints) und Apoptose-Recycling.
