@@ -47,7 +47,8 @@ Das gesamte System ist datenorientiert (**Structure of Arrays**) aufgebaut, läu
 **ASTRA_GENESYS** is a standalone, L1-cache-resident self-healing and self-optimization engine modeled after adult hippocampal neurogenesis. Compiled via Numba (`@njit`) over Structure-of-Arrays buffers with O(1) free-list apoptosis recycling, it runs at ~6,000+ ticks/sec on a single auto-pinned CPU core with zero runtime heap allocations. It decouples structural regeneration from target networks via `NicheBridge`, making it directly pluggable into **[ASTRA_Glia](https://github.com)** or other neuromorphic architectures.
 
 ---
-
+![Architektur](diagram.svg)
+---
 ## Voraussetzungen & Installation
 
 * Python 3.11+
