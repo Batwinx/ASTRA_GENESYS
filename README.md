@@ -88,3 +88,6 @@ ASTRA_GENESYS/
 └── tests/
     └── test_genesys_core.py  # Pytest-Schutzschilder für Invarianten & Heilung
 ```
+## Lizenz
+
+GNU AGPL-3.0. Wer den Code verwendet oder ändert, muss sein Projekt unter derselben Lizenz offenlegen, auch wenn es nur als Online-Dienst läuft.
