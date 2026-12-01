@@ -7,7 +7,7 @@
 ---
 
 # ASTRA_GENESYS_Warum?
-Normale Entwickler hören einen Vortrag über Agentic Engineering und machen sich Notizen.
+Entwickler hören einen Vortrag über Agentic Engineering und machen sich Notizen.
 Ich hörte einen Vortrag über Agentic Engineering und beschloss, eine L1-cache-residente Neurogenese-Engine mit biologischem Zellzyklus, Apoptose-Recycling, Self-Healing und automatischem Pruning zu bauen.
 Rückblickend betrachtet war das vermutlich nicht die effizienteste Nutzung eines Vormittags.
 Andererseits existiert jetzt ASTRA_GENESYS.
@@ -17,7 +17,7 @@ Kurz gesagt: Es ist das Ergebnis der Frage:
 
 
 # ASTRA_GENESYS_WHY?
-Most developers listen to a talk about Agentic Engineering and take notes.
+Developers listen to a talk about Agentic Engineering and take notes.
 I listened to a talk about Agentic Engineering and decided to build an L1-cache-resident neurogenesis engine with a biological cell cycle, apoptosis recycling, self-healing capabilities, and automatic pruning.
 In hindsight, this was probably not the most efficient use of a morning.
 On the other hand, ASTRA_GENESYS now exists.
