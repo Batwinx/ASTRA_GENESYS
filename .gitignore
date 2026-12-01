@@ -1,0 +1,31 @@
+# Virtuelle Umgebungen
+venv/
+.venv/
+env/
+
+# Python & Numba Bytecode / JIT-Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.nbc
+*.nbi
+
+# Pytest & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build & Distribution
+build/
+dist/
+*.egg-info/
+
+# VS Code & Editor-Dateien
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+
+# OS-Dateien
+.DS_Store
+Thumbs.db
