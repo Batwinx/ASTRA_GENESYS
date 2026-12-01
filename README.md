@@ -79,11 +79,11 @@ python run_learning_demo.py
 ```
 
 ### 3. 300-Sekunden-Cache-Stresstest
-Testet Dauerstabilität, Durchsatz (~6.000 Ticks/s) und konstanten Speicherverbrauch über 1,7+ Millionen Ticks:
+Testet Dauerstabilität, Durchsatz (~6.000 Ticks/s) und konstanten Speicherverbrauch über 1.783.257 Ticks und 284.550 recycelten Zellen:
 ```powershell
 python -m benchmark.stress_test
 ```
-
+1.783.257 Ticks und 284.550 recycelten Zellen
 ---
 
 ## Projektstruktur
